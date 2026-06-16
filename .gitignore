@@ -1,2 +1,23 @@
-# dependencies
-/node_modules
+# Dependencies — never push (huge, auto-installed with npm install)
+node_modules/
+
+# Vite build output — generated, not source
+dist/
+dist-ssr/
+
+# Local env overrides
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vite cache
+.vite/

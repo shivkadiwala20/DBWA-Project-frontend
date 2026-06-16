@@ -12,6 +12,7 @@ import StorageRoundedIcon     from '@mui/icons-material/StorageRounded';
 import MenuOpenRoundedIcon    from '@mui/icons-material/MenuOpenRounded';
 import MenuRoundedIcon        from '@mui/icons-material/MenuRounded';
 import DirectionsCarRoundedIcon from '@mui/icons-material/DirectionsCarRounded';
+import ApiRoundedIcon         from '@mui/icons-material/ApiRounded';
 
 const SIDEBAR_W  = 240;
 const COLLAPSED_W = 64;
@@ -163,7 +164,7 @@ export default function AppShell({ children }) {
           <Typography variant="caption" sx={{ color: '#94A3B8', fontSize: '0.75rem' }}>
             Open Data Integration · German Road Accidents
           </Typography>
-          <Box sx={{ ml: 'auto', display: 'flex', gap: 1 }}>
+          <Box sx={{ ml: 'auto', display: 'flex', gap: 1, alignItems: 'center' }}>
             <Box sx={{
               bgcolor: '#F0FDF4', color: '#166534', fontSize: '0.7rem',
               fontWeight: 700, px: 1.5, py: 0.5, borderRadius: 6,
@@ -178,6 +179,25 @@ export default function AppShell({ children }) {
             }}>
               279k accidents
             </Box>
+            <Tooltip title="Open Swagger / OpenAPI docs">
+              <Box
+                component="a"
+                href="http://localhost:8000/api/docs"
+                target="_blank"
+                rel="noopener noreferrer"
+                sx={{
+                  display: 'flex', alignItems: 'center', gap: 0.75,
+                  bgcolor: '#0F172A', color: '#fff', fontSize: '0.7rem',
+                  fontWeight: 700, px: 1.5, py: 0.6, borderRadius: 6,
+                  textDecoration: 'none', border: '1px solid #334155',
+                  '&:hover': { bgcolor: '#1E293B' },
+                  transition: 'background 0.15s ease',
+                }}
+              >
+                <ApiRoundedIcon sx={{ fontSize: 14 }} />
+                API Docs
+              </Box>
+            </Tooltip>
           </Box>
         </Box>
 
